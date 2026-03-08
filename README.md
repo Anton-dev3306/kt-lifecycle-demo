@@ -133,6 +133,22 @@ Durante la ejecución se observaron los mensajes correspondientes a cada
 método del ciclo de vida, confirmando el funcionamiento correcto de la
 aplicación.
 
+## Evidencias de ejecución
+
+**Ejecución de onCreate() y onStart() al iniciar la aplicación**
+
+![Ejecucion](images/ciclodevida1.png)
+
+**cierro la aplicacio y de fondo de ejecuta onPause() y onStop()**
+
+
+![Ejecucion](images/ciclodevida2.png)
+
+**Al volver a abrir la aplicacion se muestra los mensajes de la ejecucion de onPause(), onStop() que se ejecutan al mandar la aplicacion al fondo onRestart() que se ejecuta al volver a abrir la aplicacion**
+
+![Ejecucion](images/ciclodevida3.png)
+
+
 ## Conclusión
 
 La práctica permitió comprender cómo Android gestiona el ciclo de vida
